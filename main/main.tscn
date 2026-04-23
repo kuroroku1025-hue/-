@@ -1,0 +1,2132 @@
+[gd_scene format=3 uid="uid://blervb86tgcxx"]
+
+[ext_resource type="Texture2D" uid="uid://c23xh6l4tjy3s" path="res://test_art/素材/linear_32_3dmsicons.png" id="1_3wy1v"]
+[ext_resource type="Script" uid="uid://sk8a40rdbj6m" path="res://main/main.gd" id="1_4hmqs"]
+[ext_resource type="Texture2D" uid="uid://qw8rbfd82acg" path="res://test_art/素材/emojiturtle2.png" id="1_53q0u"]
+[ext_resource type="Texture2D" uid="uid://qix6hgllj4dr" path="res://test_art/素材/d439b6003af33a871fb66085d45c10385243b552.png" id="1_kfbq2"]
+[ext_resource type="Texture2D" uid="uid://bkk1ekl0cnii6" path="res://test_art/素材/54e1901dfb8bcab6c63a0dd0279f62fcaafac29a.jpg" id="1_pjrb6"]
+[ext_resource type="Script" uid="uid://cvjpahmdy88gs" path="res://main/input.gd" id="2_7eg6f"]
+[ext_resource type="Script" uid="uid://bqmbbqkfnx754" path="res://UI/story_board.gd" id="2_grrlh"]
+[ext_resource type="Script" uid="uid://wm5acic18oy7" path="res://UI/canvas_layer.gd" id="2_piupu"]
+[ext_resource type="Texture2D" uid="uid://o5rphwac4r46" path="res://test_art/素材/ffa0e59e67fb2210067cbeb5c7dcb03fc1770725.png" id="3_kfbq2"]
+[ext_resource type="Script" uid="uid://crt400s2f4fye" path="res://UI/save_data_select.gd" id="3_s758e"]
+[ext_resource type="Texture2D" uid="uid://diiq3vvvau17" path="res://test_art/素材/emojiturtle.png" id="4_4dugh"]
+[ext_resource type="PackedScene" uid="uid://b24v17qt78lgy" path="res://UI/save_data_panel.tscn" id="4_4hmqs"]
+[ext_resource type="Script" uid="uid://cshjqttgi5mjy" path="res://main/data/data.gd" id="7_4dugh"]
+[ext_resource type="PackedScene" uid="uid://n0famg4x3nmb" path="res://UI/choice_panel.tscn" id="7_67ri8"]
+[ext_resource type="Script" uid="uid://dgvgx138tpka1" path="res://UI/choices.gd" id="7_grrlh"]
+[ext_resource type="Texture2D" uid="uid://d3uy67k38raes" path="res://test_art/素材/linear_32_flatmsicons.png" id="8_bsumw"]
+[ext_resource type="Script" uid="uid://cxpts1gr662h6" path="res://main/audio_manager.gd" id="10_d7rgo"]
+[ext_resource type="Script" uid="uid://cbt6osynsbbue" path="res://main/characters_behave.gd" id="10_h3axc"]
+[ext_resource type="Theme" uid="uid://bd2u1toy2jmdj" path="res://theme/start_menu_buttons_theme.tres" id="11_cgvj2"]
+[ext_resource type="Theme" uid="uid://dr8f5m8cdwaao" path="res://theme/main_story_theme/borad_main_panel.tres" id="15_agj3o"]
+[ext_resource type="Script" uid="uid://c8cwlx3xyyioo" path="res://UI/tab_container.gd" id="16_q0sk7"]
+[ext_resource type="Script" uid="uid://cwh73m3kijwdv" path="res://UI/game_end.gd" id="18_q0sk7"]
+[ext_resource type="Script" uid="uid://bnidm3hrkwys5" path="res://UI/editor_panel/graph_edit.gd" id="19_oagth"]
+[ext_resource type="Script" uid="uid://bp0tfaop47x5y" path="res://UI/editor_panel/review.gd" id="21_re7it"]
+[ext_resource type="ButtonGroup" uid="uid://c30h3cnkgwqfr" path="res://button_group/data_button_group.tres" id="21_vapsy"]
+[ext_resource type="Script" uid="uid://bnwu6bx2d7we" path="res://UI/preview/preview_root.gd" id="22_d00gp"]
+[ext_resource type="StyleBox" uid="uid://dt4lqvnji7evj" path="res://theme/new_style_box_flat.tres" id="22_rue0h"]
+[ext_resource type="Theme" uid="uid://c64n4om6ewx5h" path="res://theme/review_theme.tres" id="23_4pcu1"]
+[ext_resource type="PackedScene" uid="uid://b78kvrw55romx" path="res://UI/preview/story_board.tscn" id="23_d00gp"]
+[ext_resource type="Texture2D" uid="uid://4e2du8hl2d6u" path="res://test_art/素材/17f6727cb8046ceca670ab9b7842829645c5f9e4.jpg" id="23_n53tw"]
+[ext_resource type="LabelSettings" uid="uid://c2uf1t6ym1tnw" path="res://theme/new_label_settings.tres" id="23_phifs"]
+[ext_resource type="StyleBox" uid="uid://ciyaeu1fmvtv0" path="res://theme/stylebox/new_style_box_flat3.tres" id="23_v40no"]
+[ext_resource type="Theme" uid="uid://bqkt8acc2d5cv" path="res://theme/review_id_theme.tres" id="24_7eg6f"]
+[ext_resource type="Theme" uid="uid://x18nfyx4endg" path="res://theme/edit_panel_theme.tres" id="26_d7rgo"]
+[ext_resource type="Theme" uid="uid://c33r60uhg324" path="res://theme/preview_button_theme.tres" id="26_rue0h"]
+[ext_resource type="StyleBox" uid="uid://cqe5q0qqpu0wi" path="res://theme/stylebox/spinbox/new_style_box_flat.tres" id="29_3le5t"]
+[ext_resource type="Script" uid="uid://dtfu32h1sof3c" path="res://UI/editor_panel/panels/story_name.gd" id="29_h3axc"]
+[ext_resource type="Texture2D" uid="uid://ctiuxdlrtpx6q" path="res://atlas_texture/new_atlas_texture.tres" id="29_snvkn"]
+[ext_resource type="StyleBox" uid="uid://tgucy3l8hj60" path="res://theme/stylebox/spinbox/new_style_box_flat2.tres" id="30_55spl"]
+[ext_resource type="Script" uid="uid://dg6kgn0ev2oto" path="res://main/story_discrption.gd" id="30_d7rgo"]
+[ext_resource type="Shader" uid="uid://cgid8fp4akj42" path="res://shader/main.gdshader" id="30_hifdc"]
+[ext_resource type="Script" uid="uid://nr5wkn0oh8xr" path="res://main/choice.gd" id="30_yjufm"]
+[ext_resource type="Texture2D" uid="uid://ctn8sf0sxwnlx" path="res://atlas_texture/new_atlas_texture_righe.tres" id="31_7ny4s"]
+[ext_resource type="Script" uid="uid://lrqhd5yjwxyr" path="res://button/last_button.gd" id="31_agj3o"]
+[ext_resource type="StyleBox" uid="uid://cn5frtxftr6vd" path="res://theme/stylebox/spinbox/new_style_box_flat3.tres" id="31_kgxi8"]
+[ext_resource type="PackedScene" uid="uid://fq5j7ouvy5l2" path="res://UI/choice_edit_panel.tscn" id="31_phifs"]
+[ext_resource type="Script" uid="uid://py5gow7nlgoc" path="res://main/story.gd" id="31_yjufm"]
+[ext_resource type="Script" uid="uid://chhsmibi6aocq" path="res://main/speaker.gd" id="32_phifs"]
+[ext_resource type="StyleBox" uid="uid://h6nk10fqtq2j" path="res://theme/stylebox/spinbox/new_style_box_flat4.tres" id="32_snvkn"]
+[ext_resource type="Script" uid="uid://df22ci6d8f0vk" path="res://main/background.gd" id="33_cgvj2"]
+[ext_resource type="StyleBox" uid="uid://c6v12upytdxhf" path="res://theme/stylebox/new_style_box_flat4.tres" id="33_hifdc"]
+[ext_resource type="Script" uid="uid://bovsns15k5uj" path="res://button/next_button.gd" id="33_l6210"]
+[ext_resource type="Script" uid="uid://w44x4ln18scb" path="res://main/character.gd" id="34_t1yuj"]
+[ext_resource type="Theme" uid="uid://cxcfs1p1e8ogm" path="res://theme/panel_theme.tres" id="34_yjufm"]
+[ext_resource type="Script" uid="uid://jtirvahcgmbq" path="res://main/behave.gd" id="35_4pcu1"]
+[ext_resource type="Script" uid="uid://b5lrdr8vs3y67" path="res://extre/texture_rect.gd" id="35_vqjab"]
+[ext_resource type="Script" uid="uid://btdorqjke5acl" path="res://main/background_music.gd" id="36_7eg6f"]
+[ext_resource type="StyleBox" uid="uid://bo8mbs4nfgjqi" path="res://theme/stylebox/new_style_box_flat2.tres" id="44_c5cfd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_67ri8"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Theme" id="Theme_grrlh"]
+Panel/styles/panel = SubResource("StyleBoxFlat_67ri8")
+
+[sub_resource type="LabelSettings" id="LabelSettings_kfbq2"]
+font_size = 100
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 20
+shadow_color = Color(0.5686275, 0.32156864, 0.16862746, 0.70980394)
+shadow_offset = Vector2(10, 10)
+
+[sub_resource type="Theme" id="Theme_oagth"]
+HBoxContainer/constants/separation = 50
+
+[sub_resource type="Theme" id="Theme_yjufm"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7ny4s"]
+font_size = 30
+font_color = Color(0.20091507, 0.47362465, 0.7029373, 1)
+outline_size = 5
+
+[sub_resource type="LabelSettings" id="LabelSettings_agj3o"]
+font_size = 25
+font_color = Color(0.20091507, 0.47362465, 0.7029373, 1)
+outline_size = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_na0o7"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(190.59636, 384.4215, 34.521652, 32.65558)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73k8k"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(350.86926, 771.3623, 32.59601, 29.441528)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5xyti"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(447.01624, 831.3596, 33.079712, 33.079712)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_piupu"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(480.18375, 831.78467, 32.557343, 33.275513)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3o0a"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(638.1819, 1216.4106, 33.927856, 32.000122)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0sk7"]
+atlas = ExtResource("8_bsumw")
+region = Rect2(384.43292, 577.35345, 31.475311, 30.396118)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s758e"]
+atlas = ExtResource("8_bsumw")
+region = Rect2(415.69925, 1407.2611, 32.181793, 33.4563)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwfqn"]
+bg_color = Color(0.5614269, 0.74330646, 0.9352749, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.8517041, 0.924149, 0.98336273, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fs8t5"]
+bg_color = Color(0.23444867, 0.64456266, 0.85220313, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.8517041, 0.924149, 0.98336273, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d2woh"]
+bg_color = Color(0.10523928, 0.41245016, 0.5612105, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.8517041, 0.924149, 0.98336273, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6210"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Theme" id="Theme_6upbg"]
+Button/colors/font_color = Color(0.72165376, 0.9193781, 0.9920934, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_pressed_color = Color(0.6587921, 0.823172, 0.9252426, 1)
+Button/colors/font_outline_color = Color(0.46525866, 0.88710916, 0.8359322, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/constants/outline_size = 5
+Button/font_sizes/font_size = 16
+Button/styles/hover = SubResource("StyleBoxFlat_xwfqn")
+Button/styles/normal = SubResource("StyleBoxFlat_fs8t5")
+Button/styles/pressed = SubResource("StyleBoxFlat_d2woh")
+GridContainer/constants/h_separation = 20
+GridContainer/constants/v_separation = 20
+Panel/styles/panel = SubResource("StyleBoxFlat_l6210")
+
+[sub_resource type="LabelSettings" id="LabelSettings_l6210"]
+font_size = 40
+font_color = Color(0.20091507, 0.47362465, 0.7029373, 1)
+outline_size = 5
+
+[sub_resource type="LabelSettings" id="LabelSettings_6upbg"]
+font_size = 50
+font_color = Color(0.20091507, 0.47362465, 0.7029373, 1)
+outline_size = 5
+
+[sub_resource type="Theme" id="Theme_7eg6f"]
+Button/font_sizes/font_size = 35
+
+[sub_resource type="Theme" id="Theme_phifs"]
+Panel/styles/panel = ExtResource("22_rue0h")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yyc07"]
+bg_color = Color(0.81485415, 0.56283903, 0.418397, 1)
+border_color = Color(0.076189764, 0.3866983, 0.69466746, 1)
+
+[sub_resource type="Theme" id="Theme_kgxi8"]
+GraphNode/styles/panel = null
+GraphNode/styles/titlebar = ExtResource("23_v40no")
+GraphNode/styles/titlebar_selected = SubResource("StyleBoxFlat_yyc07")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h3axc"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Theme" id="Theme_d7rgo"]
+Panel/styles/panel = SubResource("StyleBoxFlat_h3axc")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_snvkn"]
+shader = ExtResource("30_hifdc")
+shader_parameter/hover_amount = 0.0
+shader_parameter/press_amount = 0.0
+shader_parameter/hover_color = Color(0.52356476, 1.199976, 1.199976, 1)
+shader_parameter/press_color = Color(0.94509804, 0.7372549, 0.7764706, 1)
+
+[sub_resource type="InputEventKey" id="InputEventKey_7ny4s"]
+device = -1
+keycode = 65
+unicode = 97
+
+[sub_resource type="Shortcut" id="Shortcut_agj3o"]
+events = [SubResource("InputEventKey_7ny4s")]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_agj3o"]
+shader = ExtResource("30_hifdc")
+shader_parameter/hover_amount = 0.0
+shader_parameter/press_amount = 0.0
+shader_parameter/hover_color = Color(0.524, 1.2, 1.2, 1)
+shader_parameter/press_color = Color(0.945, 0.737, 0.776, 1)
+
+[sub_resource type="InputEventKey" id="InputEventKey_agj3o"]
+device = -1
+keycode = 68
+unicode = 100
+
+[sub_resource type="Shortcut" id="Shortcut_6upbg"]
+events = [SubResource("InputEventKey_agj3o")]
+
+[sub_resource type="Theme" id="Theme_rue0h"]
+SpinBox/styles/down_background = ExtResource("29_3le5t")
+SpinBox/styles/down_background_disabled = ExtResource("30_55spl")
+SpinBox/styles/down_background_hovered = ExtResource("31_kgxi8")
+SpinBox/styles/down_background_pressed = ExtResource("32_snvkn")
+SpinBox/styles/up_background = ExtResource("29_3le5t")
+SpinBox/styles/up_background_disabled = ExtResource("30_55spl")
+SpinBox/styles/up_background_hovered = ExtResource("31_kgxi8")
+SpinBox/styles/up_background_pressed = ExtResource("33_hifdc")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ny4s"]
+bg_color = Color(0.27236682, 0.19979939, 0.29164153, 1)
+
+[sub_resource type="Theme" id="Theme_agj3o"]
+SpinBox/styles/down_background = SubResource("StyleBoxFlat_7ny4s")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_d00gp"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rue0h"]
+bg_color = Color(0.36862746, 0.49411765, 0.627451, 0.74509805)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="Theme" id="Theme_c5cfd"]
+Panel/styles/panel = SubResource("StyleBoxFlat_rue0h")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v40no"]
+bg_color = Color(0.45490196, 0.8745098, 0.8901961, 0.5058824)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0.34716338, 0.37383392, 0.6)
+shadow_size = 7
+shadow_offset = Vector2(0, 10)
+
+[sub_resource type="Theme" id="Theme_v40no"]
+Panel/styles/panel = SubResource("StyleBoxFlat_v40no")
+
+[sub_resource type="Theme" id="Theme_omb8t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k5bb4"]
+bg_color = Color(0.27058825, 0.63529414, 0.7921569, 0.6431373)
+
+[sub_resource type="Theme" id="Theme_3le5t"]
+Panel/styles/panel = SubResource("StyleBoxFlat_k5bb4")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_028el"]
+bg_color = Color(0.3927018, 0.6370977, 0.75450397, 1)
+
+[sub_resource type="Theme" id="Theme_yyc07"]
+Panel/styles/panel = SubResource("StyleBoxFlat_028el")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_snvkn"]
+bg_color = Color(0.760926, 0.5668805, 0.34831634, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c5cfd"]
+bg_color = Color(0.7411765, 0.5647059, 0.3529412, 0.654902)
+
+[sub_resource type="Theme" id="Theme_k5bb4"]
+Label/styles/normal = SubResource("StyleBoxFlat_snvkn")
+Panel/styles/panel = SubResource("StyleBoxFlat_c5cfd")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3le5t"]
+bg_color = Color(0.32156864, 0.6431373, 0.8, 0.7490196)
+
+[sub_resource type="Theme" id="Theme_55spl"]
+Panel/styles/panel = SubResource("StyleBoxFlat_3le5t")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kgxi8"]
+bg_color = Color(0.3342786, 0.63872546, 0.80779964, 1)
+
+[sub_resource type="Theme" id="Theme_snvkn"]
+Panel/styles/panel = SubResource("StyleBoxFlat_kgxi8")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hifdc"]
+bg_color = Color(0.33131635, 0.6448506, 0.7780119, 1)
+
+[sub_resource type="Theme" id="Theme_7ny4s"]
+Panel/styles/panel = SubResource("StyleBoxFlat_hifdc")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_agj3o"]
+bg_color = Color(0.36539897, 0.64999545, 0.7113435, 1)
+
+[sub_resource type="Theme" id="Theme_l6210"]
+Panel/styles/panel = SubResource("StyleBoxFlat_agj3o")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_omb8t"]
+bg_color = Color(0.8267889, 0.69089085, 0.38887054, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_color = Color(0.9647059, 0.53333336, 0.9647059, 0.6)
+shadow_size = 10
+shadow_offset = Vector2(0, 10)
+
+[sub_resource type="Theme" id="Theme_028el"]
+Panel/styles/panel = SubResource("StyleBoxFlat_omb8t")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_55spl"]
+bg_color = Color(0.4561051, 0.7999, 0.95894736, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 20
+shadow_color = Color(0.44202435, 0.13814396, 0.5030696, 0.6)
+shadow_size = 7
+shadow_offset = Vector2(7, 7)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d7rgo"]
+bg_color = Color(0.88251173, 0.7257431, 0.69852203, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0.7921569, 0.6)
+shadow_size = 10
+shadow_offset = Vector2(7, 7)
+
+[sub_resource type="Theme" id="Theme_jofbb"]
+Button/colors/font_color = Color(0.30323246, 0.30323303, 0.3032326, 1)
+Button/colors/font_outline_color = Color(0.796243, 0.796243, 0.796243, 1)
+Button/constants/outline_size = 10
+Button/font_sizes/font_size = 25
+Button/styles/hover = SubResource("StyleBoxFlat_55spl")
+Button/styles/normal = ExtResource("44_c5cfd")
+Button/styles/pressed = SubResource("StyleBoxFlat_d7rgo")
+HBoxContainer/constants/separation = 50
+
+[sub_resource type="Theme" id="Theme_h3axc"]
+HBoxContainer/constants/separation = 40
+
+[sub_resource type="Theme" id="Theme_ue0mw"]
+Button/font_sizes/font_size = 40
+
+[sub_resource type="Theme" id="Theme_vqjab"]
+Button/font_sizes/font_size = 40
+Button/fonts/font = null
+
+[sub_resource type="Theme" id="Theme_67ri8"]
+HBoxContainer/constants/separation = 40
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_grrlh"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(191.53276, 386.318, 33.036148, 31.121033)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0i4oc"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(352.00098, 769.96423, 32.77121, 31.229004)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vapsy"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(416.5914, 0.83387756, 30.110931, 32.231438)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsumw"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(863.37354, 896.2502, 33.601135, 31.863098)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fwcvl"]
+atlas = ExtResource("1_3wy1v")
+region = Rect2(446.9633, 607.3128, 33.601105, 33.890747)
+
+[sub_resource type="LabelSettings" id="LabelSettings_cgvj2"]
+font_size = 30
+
+[node name="Main" type="Node" unique_id=880054462 groups=["main"]]
+script = ExtResource("1_4hmqs")
+
+[node name="Input" type="Node" parent="." unique_id=282689541]
+script = ExtResource("2_7eg6f")
+
+[node name="Data" type="Node" parent="." unique_id=1274375804 groups=["data"]]
+script = ExtResource("7_4dugh")
+max_selection = 10
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1059971968]
+script = ExtResource("2_piupu")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1690173635]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_pjrb6")
+expand_mode = 2
+
+[node name="Start" type="Control" parent="CanvasLayer" unique_id=498191192]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="Panel" parent="CanvasLayer/Start" unique_id=68523224]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Start/Background" unique_id=900450716]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_kfbq2")
+expand_mode = 2
+
+[node name="Title" type="Panel" parent="CanvasLayer/Start" unique_id=210609322]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.27100003
+anchor_top = 0.30900002
+anchor_right = 0.75000006
+anchor_bottom = 0.48100004
+offset_left = -0.1920166
+offset_top = -0.23200989
+offset_right = -6.1035156e-05
+offset_bottom = 0.3119812
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_grrlh")
+
+[node name="Label" type="Label" parent="CanvasLayer/Start/Title" unique_id=1015460590]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.052
+anchor_top = -0.115
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.29470825
+offset_top = -0.06308174
+grow_horizontal = 2
+grow_vertical = 2
+text = "剧情编辑器 测试版v0"
+label_settings = SubResource("LabelSettings_kfbq2")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Config" type="Panel" parent="CanvasLayer/Start" unique_id=2022205437]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.104
+anchor_top = 0.81500006
+anchor_right = 0.896
+anchor_bottom = 0.96300006
+offset_left = 0.19200134
+offset_top = -0.12005615
+offset_right = -0.1920166
+offset_bottom = -0.024047852
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("11_cgvj2")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Start/Config" unique_id=1121962103]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -42.0
+offset_top = -20.0
+offset_right = 42.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_oagth")
+
+[node name="GameStart" type="Button" parent="CanvasLayer/Start/Config/HBoxContainer" unique_id=373313549]
+layout_mode = 2
+text = "开始游戏"
+
+[node name="GameContinue" type="Button" parent="CanvasLayer/Start/Config/HBoxContainer" unique_id=826919741]
+layout_mode = 2
+text = "继续游戏"
+
+[node name="EditorPanel" type="Button" parent="CanvasLayer/Start/Config/HBoxContainer" unique_id=1825213425]
+layout_mode = 2
+text = "编写故事"
+
+[node name="CreateBehave" type="Button" parent="CanvasLayer/Start/Config/HBoxContainer" unique_id=680407589]
+layout_mode = 2
+text = "角色效果(敬请期待)"
+
+[node name="Folder" type="Button" parent="CanvasLayer/Start/Config/HBoxContainer" unique_id=2018822180]
+layout_mode = 2
+text = "故事文件"
+
+[node name="Menu" type="Button" parent="CanvasLayer/Start/Config/HBoxContainer" unique_id=692474056]
+layout_mode = 2
+text = "控制面板"
+
+[node name="Quit" type="Button" parent="CanvasLayer/Start/Config/HBoxContainer" unique_id=539297938]
+layout_mode = 2
+text = "退出"
+
+[node name="LoadDataSelect" type="Panel" parent="CanvasLayer/Start" unique_id=1171786137]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.38200003
+anchor_top = 0.469
+anchor_right = 0.61800003
+anchor_bottom = 0.66700006
+offset_left = -0.06402588
+offset_top = 0.08798218
+offset_right = 0.063964844
+offset_bottom = -0.21603394
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_s758e")
+slot_panel = ExtResource("4_4hmqs")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/Start/LoadDataSelect" unique_id=1491715149]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Start/LoadDataSelect/ScrollContainer" unique_id=759159882]
+layout_mode = 2
+
+[node name="StoryBoard" type="Control" parent="CanvasLayer" unique_id=1013682961]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_yjufm")
+script = ExtResource("2_grrlh")
+
+[node name="BackGround" type="Panel" parent="CanvasLayer/StoryBoard" unique_id=914985549]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/StoryBoard/BackGround" unique_id=1804978782]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_pjrb6")
+expand_mode = 2
+
+[node name="AudioManager" type="Node" parent="CanvasLayer/StoryBoard" unique_id=459363943]
+script = ExtResource("10_d7rgo")
+
+[node name="CharactersBehave" type="Control" parent="CanvasLayer/StoryBoard" unique_id=1097383575]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("10_h3axc")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/StoryBoard/CharactersBehave" unique_id=779446851]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.09200001
+anchor_top = 0.43
+anchor_right = 0.39200002
+anchor_bottom = 0.75600004
+offset_left = -0.64001465
+offset_top = -0.3999939
+offset_right = -56.640015
+offset_bottom = -0.4800415
+texture = ExtResource("4_4dugh")
+expand_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/StoryBoard/CharactersBehave" unique_id=582550521]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.52500004
+anchor_top = 0.38500002
+anchor_right = 0.83300006
+anchor_bottom = 0.8
+offset_left = -6.1035156e-05
+offset_top = 0.19998169
+offset_right = 0.6398926
+texture = ExtResource("3_kfbq2")
+expand_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer/StoryBoard/CharactersBehave" unique_id=1138897476]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.09200001
+anchor_top = 0.43
+anchor_right = 0.39200002
+anchor_bottom = 0.75600004
+offset_left = 551.36
+offset_top = -32.399994
+offset_right = 383.36
+offset_bottom = 31.519958
+expand_mode = 2
+
+[node name="Board" type="Panel" parent="CanvasLayer/StoryBoard" unique_id=37746617]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.021000002
+anchor_top = 0.74100006
+anchor_right = 0.97900003
+anchor_bottom = 0.96300006
+offset_left = -0.19200134
+offset_top = -0.16802979
+offset_right = 0.1920166
+offset_bottom = -0.024047852
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("15_agj3o")
+
+[node name="Character" type="Panel" parent="CanvasLayer/StoryBoard/Board" unique_id=326413550]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.007
+anchor_top = 0.056
+anchor_right = 0.094000004
+anchor_bottom = 0.94400007
+offset_left = 0.27199984
+offset_top = -0.06400013
+offset_right = 0.22399902
+offset_bottom = 0.06399536
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/StoryBoard/Board/Character" unique_id=2073500032]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.083000004
+anchor_top = 0.062000003
+anchor_right = 0.91700006
+anchor_bottom = 0.625
+offset_left = 0.031999588
+offset_top = 0.06399965
+offset_right = -0.03200531
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_53q0u")
+expand_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/StoryBoard/Board/Character" unique_id=1151062489]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.083000004
+anchor_top = 0.75000006
+anchor_right = 0.91700006
+anchor_bottom = 0.93700004
+offset_left = 0.031999588
+offset_right = -0.03200531
+offset_bottom = 0.06399536
+text = "龟龟"
+label_settings = SubResource("LabelSettings_7ny4s")
+horizontal_alignment = 1
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Text" type="Panel" parent="CanvasLayer/StoryBoard/Board" unique_id=1155583265]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.109000005
+anchor_top = 0.11100001
+anchor_right = 0.84800005
+anchor_bottom = 0.88900006
+offset_left = -0.33599854
+offset_top = 0.01599884
+offset_right = -16.230957
+offset_bottom = -0.01600647
+
+[node name="Label" type="Label" parent="CanvasLayer/StoryBoard/Board/Text" unique_id=1542899780]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.029000001
+anchor_top = 0.071
+anchor_right = 0.9710001
+anchor_bottom = 0.929
+offset_left = 0.33599854
+offset_top = 0.04799986
+offset_right = -0.33605957
+offset_bottom = -0.04800415
+grow_horizontal = 2
+grow_vertical = 2
+text = "我是龟龟"
+label_settings = SubResource("LabelSettings_agj3o")
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Config" type="Panel" parent="CanvasLayer/StoryBoard/Board" unique_id=1818082841]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.855
+anchor_top = 0.056
+anchor_right = 0.99300003
+anchor_bottom = 0.94400007
+offset_left = 0.079956055
+offset_top = -0.06400013
+offset_right = -0.27197266
+offset_bottom = 0.06399536
+
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer/StoryBoard/Board/Config" unique_id=487852660]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.77222
+offset_top = -65.0
+offset_right = 66.77222
+offset_bottom = 65.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("15_agj3o")
+columns = 3
+
+[node name="Save" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=1131669022]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+icon = SubResource("AtlasTexture_na0o7")
+
+[node name="Load" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=416080878]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+icon = SubResource("AtlasTexture_73k8k")
+
+[node name="Button4" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=153290866]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="Next" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=1411927652]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+icon = SubResource("AtlasTexture_5xyti")
+
+[node name="Auto" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=1616844376]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+icon = SubResource("AtlasTexture_piupu")
+
+[node name="Button8" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=1570020823]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="Menu" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=44673050]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+icon = SubResource("AtlasTexture_n3o0a")
+
+[node name="StartMenu" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=365752289]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+icon = SubResource("AtlasTexture_q0sk7")
+
+[node name="Quit" type="Button" parent="CanvasLayer/StoryBoard/Board/Config/GridContainer" unique_id=2126650632]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+icon = SubResource("AtlasTexture_s758e")
+
+[node name="Choices" type="Panel" parent="CanvasLayer/StoryBoard" unique_id=817833728]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.333
+anchor_top = 0.289
+anchor_right = 0.66700006
+anchor_bottom = 0.531
+offset_left = 0.64001465
+offset_top = -0.11999512
+offset_right = -0.6401367
+offset_bottom = -0.08807373
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_6upbg")
+script = ExtResource("7_grrlh")
+choice_panel = ExtResource("7_67ri8")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/StoryBoard/Choices" unique_id=1171794909]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/StoryBoard/Choices/ScrollContainer" unique_id=1020119774]
+layout_mode = 2
+
+[node name="GameEnd" type="Panel" parent="CanvasLayer/StoryBoard" unique_id=1106216345]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.3
+anchor_top = 0.289
+anchor_right = 0.70000005
+anchor_bottom = 0.53300005
+offset_top = -0.24798584
+offset_right = -0.00012207031
+offset_bottom = -2.2480469
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("15_agj3o")
+script = ExtResource("18_q0sk7")
+
+[node name="Title" type="Label" parent="CanvasLayer/StoryBoard/GameEnd" unique_id=1725239135]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -64.00006
+offset_top = 24.12799
+offset_right = 55.99994
+offset_bottom = 66.12799
+grow_horizontal = 2
+text = "游戏结束"
+label_settings = SubResource("LabelSettings_l6210")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Discription" type="Label" parent="CanvasLayer/StoryBoard/GameEnd" unique_id=1107151843]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Game Over"
+label_settings = SubResource("LabelSettings_6upbg")
+
+[node name="Button" type="Button" parent="CanvasLayer/StoryBoard/GameEnd" unique_id=374032557]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -40.00006
+offset_top = -77.39203
+offset_right = 37.99994
+offset_bottom = -20.392029
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_7eg6f")
+text = "返回"
+
+[node name="StoryTimer" type="Timer" parent="CanvasLayer/StoryBoard" unique_id=788823320]
+
+[node name="EditorPanel" type="Control" parent="CanvasLayer" unique_id=1314538487]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabContainer" type="TabContainer" parent="CanvasLayer/EditorPanel" unique_id=130745847]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.028
+anchor_top = 0.062000003
+anchor_right = 0.96500003
+anchor_bottom = 0.92600006
+offset_left = -0.25600052
+offset_top = -0.1760025
+offset_right = 0.3199463
+offset_bottom = -0.048034668
+current_tab = 0
+
+[node name="故事编辑" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer" unique_id=1736383975]
+layout_mode = 2
+theme = SubResource("Theme_phifs")
+metadata/_tab_index = 0
+
+[node name="GraphEdit" type="GraphEdit" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑" unique_id=577765740]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.674
+anchor_bottom = 1.0
+offset_left = 586.496
+offset_top = 1.0
+offset_right = 586.5759
+grow_horizontal = 0
+theme = SubResource("Theme_kgxi8")
+scroll_offset = Vector2(0, -31)
+right_disconnects = true
+zoom = 0.4
+script = ExtResource("19_oagth")
+
+[node name="Review" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑" unique_id=954384011]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.689
+anchor_top = 0.032
+anchor_right = 0.9850001
+anchor_bottom = 0.929
+offset_left = -1213.4395
+offset_top = -30.655945
+offset_right = -1210.1259
+offset_bottom = 40.027527
+grow_horizontal = 0
+grow_vertical = 2
+script = ExtResource("21_re7it")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" unique_id=989377661]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.035
+anchor_top = 0.002
+anchor_right = 0.98100007
+anchor_bottom = 0.002
+offset_left = 0.025323868
+offset_top = 7.65352
+offset_right = -0.19873047
+offset_bottom = 1128.6536
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("23_4pcu1")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer" unique_id=499973996]
+layout_mode = 2
+
+[node name="ID" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer" unique_id=656551053]
+custom_minimum_size = Vector2(300, 30)
+layout_mode = 2
+theme = SubResource("Theme_d7rgo")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID" unique_id=1745107113]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.3000001
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("24_7eg6f")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=1960726028]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+
+[node name="Current" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=461675011]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+label_settings = ExtResource("23_phifs")
+
+[node name="Last" type="TextureButton" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=847725283]
+material = SubResource("ShaderMaterial_snvkn")
+layout_mode = 2
+shortcut = SubResource("Shortcut_agj3o")
+texture_normal = ExtResource("29_snvkn")
+texture_pressed = ExtResource("29_snvkn")
+texture_hover = ExtResource("29_snvkn")
+script = ExtResource("31_agj3o")
+
+[node name="Next" type="TextureButton" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=1888308751]
+material = SubResource("ShaderMaterial_agj3o")
+layout_mode = 2
+shortcut = SubResource("Shortcut_6upbg")
+texture_normal = ExtResource("31_7ny4s")
+texture_pressed = ExtResource("31_7ny4s")
+texture_hover = ExtResource("31_7ny4s")
+script = ExtResource("33_l6210")
+
+[node name="SpinBox" type="SpinBox" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=1007849486]
+layout_mode = 2
+theme = SubResource("Theme_rue0h")
+
+[node name="Button" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=1007748004]
+layout_mode = 2
+theme = SubResource("Theme_agj3o")
+text = "查找"
+
+[node name="Create" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=71014835]
+layout_mode = 2
+text = "创建"
+
+[node name="Delete" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer" unique_id=1591175617]
+layout_mode = 2
+text = "删除"
+
+[node name="Type" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID" unique_id=1273029388]
+layout_mode = 0
+offset_top = 8.0
+offset_right = 54.0
+offset_bottom = 31.0
+text = "故事ID:"
+label_settings = ExtResource("23_phifs")
+
+[node name="PreviewButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer" unique_id=1787124142]
+layout_mode = 2
+theme = ExtResource("26_rue0h")
+text = "预览"
+
+[node name="PreviewWindow" type="Control" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer" unique_id=111970018]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+script = ExtResource("22_d00gp")
+ui_packscene = ExtResource("23_d00gp")
+
+[node name="NoPreview" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/PreviewWindow" unique_id=1303809476]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("23_n53tw")
+expand_mode = 2
+
+[node name="Preview" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/PreviewWindow" unique_id=2024905392]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("ViewportTexture_d00gp")
+expand_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer" unique_id=248431701]
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+theme = ExtResource("26_d7rgo")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer" unique_id=2019817121]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="ChoicesButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1627519881]
+layout_mode = 2
+text = "选项"
+
+[node name="Choices" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=744436427]
+visible = false
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+theme = SubResource("Theme_c5cfd")
+script = ExtResource("30_yjufm")
+choice_edit_panel = ExtResource("31_phifs")
+
+[node name="ChoiceAddPanel" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices" unique_id=1315954077]
+custom_minimum_size = Vector2(350, 100)
+layout_mode = 0
+offset_left = 72.0
+offset_top = 10.272095
+offset_right = 464.0
+offset_bottom = 114.0
+theme = SubResource("Theme_v40no")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices/ChoiceAddPanel" unique_id=1160823297]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 7.7279053
+offset_right = 88.0
+offset_bottom = 39.727905
+text = "添加选项"
+vertical_alignment = 1
+
+[node name="LineEdit" type="LineEdit" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices/ChoiceAddPanel" unique_id=1812276392]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 56.0
+offset_right = 329.0
+offset_bottom = 88.0
+
+[node name="Add" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices/ChoiceAddPanel" unique_id=287935925]
+layout_mode = 0
+offset_left = 340.0
+offset_top = 56.0
+offset_right = 382.0
+offset_bottom = 89.0
+text = "添加"
+
+[node name="SpinBox" type="SpinBox" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices/ChoiceAddPanel" unique_id=617017586]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 56.0
+offset_right = 94.5
+offset_bottom = 87.0
+min_value = -1.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices" unique_id=585540360]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.14400001
+anchor_top = 0.407
+anchor_right = 0.93700004
+anchor_bottom = 0.94000006
+offset_top = -0.10001373
+offset_right = -0.05923462
+offset_bottom = -3.0517578e-05
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices/ScrollContainer" unique_id=708896999]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices" unique_id=2030896603]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.032
+anchor_top = 0.051000003
+anchor_right = 0.128
+anchor_bottom = 0.17500001
+offset_top = 2.6999931
+offset_bottom = 0.12788773
+theme = SubResource("Theme_omb8t")
+text = "选项："
+vertical_alignment = 1
+
+[node name="SpeakerButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=417969101]
+layout_mode = 2
+text = "讲述者名"
+
+[node name="Speaker" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1725498071]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = SubResource("Theme_3le5t")
+script = ExtResource("32_phifs")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Speaker" unique_id=121990664]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.20500001
+anchor_right = 0.143
+anchor_bottom = 0.845
+offset_left = 0.059203625
+offset_top = 0.022063255
+offset_right = 0.0592041
+offset_bottom = 0.022064209
+text = "讲述者："
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Speaker" unique_id=744810216]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.15900001
+anchor_top = 0.28500003
+anchor_right = 0.39900002
+anchor_bottom = 0.76500005
+offset_left = 0.059196472
+offset_top = 0.022063255
+offset_right = 0.059188843
+offset_bottom = 0.022060394
+vertical_alignment = 1
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="LineEdit" type="LineEdit" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Speaker" unique_id=75254020]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41500002
+anchor_top = 0.125
+anchor_right = 0.864
+anchor_bottom = 0.9250001
+offset_left = 0.059188843
+offset_top = 0.022064209
+offset_bottom = 0.022060394
+
+[node name="Apply" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Speaker" unique_id=1291184797]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.88000005
+anchor_top = 0.060000002
+anchor_right = 0.9760001
+anchor_bottom = 0.86
+offset_left = -3.0517578e-05
+offset_right = -3.0517578e-05
+text = "修改"
+
+[node name="StoryButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1726743538]
+layout_mode = 2
+text = "故事"
+
+[node name="Story" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=280065918]
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+theme = SubResource("Theme_yyc07")
+script = ExtResource("31_yjufm")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Story" unique_id=1444305760]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.021000002
+anchor_right = 0.143
+anchor_bottom = 0.053000003
+offset_left = 0.059203625
+offset_top = -0.2279377
+offset_right = 0.0592041
+offset_bottom = -0.12792587
+text = "故事："
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Story" unique_id=751067763]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.59000003
+anchor_right = 0.9760001
+anchor_bottom = 0.95000005
+offset_top = 1.5258789e-05
+offset_right = 0.44076538
+theme = SubResource("Theme_k5bb4")
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 2
+
+[node name="TextEdit" type="TextEdit" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Story" unique_id=2022578833]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.11000001
+anchor_right = 0.97700006
+anchor_bottom = 0.53000003
+offset_top = 9.999985
+offset_right = -0.05923462
+offset_bottom = 9.9999695
+wrap_mode = 1
+
+[node name="Apply" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Story" unique_id=1313856317]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.16000001
+anchor_top = 0.007
+anchor_right = 0.284
+anchor_bottom = 0.1
+offset_top = 0.164114
+offset_bottom = -0.035884857
+text = "修改"
+
+[node name="BackgroundButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=2040340850]
+layout_mode = 2
+text = "背景图片"
+
+[node name="Background" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=302776040]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme = SubResource("Theme_55spl")
+script = ExtResource("33_cgvj2")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=61477175]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.026
+anchor_right = 0.127
+anchor_bottom = 0.18100001
+offset_left = 0.059203625
+offset_top = 0.07206392
+offset_right = 0.059200287
+offset_bottom = 0.072063446
+text = "背景："
+vertical_alignment = 1
+
+[node name="Preview" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=1522750288]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 92.0
+offset_right = 176.0
+offset_bottom = 188.0
+theme = ExtResource("34_yjufm")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background/Preview" unique_id=1489703924]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 2
+
+[node name="PreviewTitle" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=1280019307]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 60.0
+offset_right = 176.0
+offset_bottom = 84.0
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background/PreviewTitle" unique_id=2107374703]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "预览"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=1687410870]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.367
+anchor_top = 0.066
+anchor_right = 0.9760001
+anchor_bottom = 0.94500005
+offset_left = 0.0592041
+offset_top = 0.07209492
+offset_right = 0.00018310547
+offset_bottom = 0.27207947
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("34_yjufm")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=1392535503]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.367
+anchor_top = 0.066
+anchor_right = 0.9760001
+anchor_bottom = 0.94600004
+offset_left = 0.0592041
+offset_top = 0.0720644
+offset_right = -3.0517578e-05
+offset_bottom = 0.072052
+theme = ExtResource("34_yjufm")
+expand_mode = 2
+
+[node name="Apply" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=1342397615]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.19000001
+anchor_right = 0.14
+anchor_bottom = 0.39000002
+offset_top = 2.9999657
+offset_right = 2.0
+offset_bottom = -3.0517578e-05
+text = "修改"
+
+[node name="Update" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=528456994]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.46600002
+anchor_right = 0.11100001
+anchor_bottom = 0.666
+offset_left = 0.059203625
+offset_top = 0.7999649
+offset_right = 16.499996
+offset_bottom = 0.07206726
+text = "上传"
+
+[node name="Delete" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" unique_id=560183332]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.73
+anchor_right = 0.14
+anchor_bottom = 0.93000007
+offset_top = 3.9999695
+offset_right = 2.0
+offset_bottom = 0.9999542
+text = "删除"
+
+[node name="CharacterButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1287980489]
+layout_mode = 2
+text = "讲述者图片"
+
+[node name="Character" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=392041504]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme = SubResource("Theme_snvkn")
+script = ExtResource("34_t1yuj")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=2113330466]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.026
+anchor_right = 0.127
+anchor_bottom = 0.18100001
+offset_left = 0.059203625
+offset_top = 0.07206392
+offset_right = 0.059200287
+offset_bottom = 0.072063446
+text = "角色："
+vertical_alignment = 1
+
+[node name="Preview" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=1550522900]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 93.0
+offset_right = 176.0
+offset_bottom = 189.0
+theme = ExtResource("34_yjufm")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character/Preview" unique_id=2078302126]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 2
+
+[node name="PreviewTitle" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=361993916]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 61.0
+offset_right = 176.0
+offset_bottom = 85.0
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character/PreviewTitle" unique_id=776022085]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "预览"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=1295704296]
+layout_mode = 1
+offset_left = 183.5592
+offset_top = 13.272095
+offset_right = 488.0
+offset_bottom = 189.2721
+theme = ExtResource("34_yjufm")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=1783042162]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.367
+anchor_top = 0.066
+anchor_right = 0.9760001
+anchor_bottom = 0.94600004
+offset_left = 0.0592041
+offset_top = 0.0720644
+offset_right = -3.0517578e-05
+offset_bottom = 0.072052
+expand_mode = 2
+
+[node name="Apply" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=1842899466]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.21000001
+anchor_right = 0.14
+anchor_bottom = 0.41000003
+offset_top = 2.9999695
+offset_bottom = -3.8146973e-05
+text = "修改"
+
+[node name="Update" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=1524178707]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.46600002
+anchor_right = 0.13900001
+anchor_bottom = 0.666
+offset_left = 0.059203625
+offset_top = 3.0720596
+offset_right = 2.4999924
+offset_bottom = 0.07206726
+text = "上传"
+
+[node name="Delete" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" unique_id=1283907450]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.73
+anchor_right = 0.14
+anchor_bottom = 0.93000007
+offset_top = -3.0517578e-05
+offset_bottom = -4.5776367e-05
+text = "删除"
+
+[node name="StoryNameButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=166443517]
+layout_mode = 2
+text = "故事名"
+
+[node name="StoryName" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=320873740]
+visible = false
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = SubResource("Theme_7ny4s")
+script = ExtResource("29_h3axc")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryName" unique_id=1773619335]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.27
+anchor_right = 0.143
+anchor_bottom = 0.73
+offset_left = 0.059203625
+offset_right = 0.0592041
+grow_vertical = 2
+text = "故事名："
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryName" unique_id=583847679]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.15900001
+anchor_top = 0.27
+anchor_right = 0.38300002
+anchor_bottom = 0.74500006
+offset_left = 0.05923462
+offset_right = 0.05897522
+offset_bottom = 0.24999619
+grow_vertical = 2
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="LineEdit" type="LineEdit" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryName" unique_id=572447561]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41500002
+anchor_top = 0.125
+anchor_right = 0.864
+anchor_bottom = 0.9250001
+offset_left = 0.5000305
+offset_top = 0.022094727
+offset_right = 6.1035156e-05
+offset_bottom = 0.022090912
+grow_vertical = 2
+
+[node name="Apply" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryName" unique_id=655292388]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.88000005
+anchor_top = 0.125
+anchor_right = 0.9760001
+anchor_bottom = 0.90000004
+offset_top = -1.25
+grow_horizontal = 0
+grow_vertical = 2
+text = "修改"
+
+[node name="StoryDiscriptionButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1579454467]
+layout_mode = 2
+text = "故事描述"
+
+[node name="StoryDiscription" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1828067825]
+visible = false
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+theme = SubResource("Theme_l6210")
+script = ExtResource("30_d7rgo")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscription" unique_id=503518385]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.051000003
+anchor_right = 0.11100001
+anchor_bottom = 0.171
+offset_left = 0.059203625
+offset_top = 0.07209396
+offset_right = 0.059200287
+offset_bottom = -0.92790604
+text = "描述："
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscription" unique_id=1217052096]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.127
+anchor_top = 0.067
+anchor_right = 0.4
+anchor_bottom = 0.851
+offset_left = 0.059200287
+offset_top = -0.05999279
+offset_bottom = 0.07209778
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="TextEdit" type="TextEdit" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscription" unique_id=255777674]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.416
+anchor_top = 0.067
+anchor_right = 0.864
+anchor_bottom = 0.851
+offset_left = 4.5776367e-05
+offset_top = -0.060027122
+offset_right = 6.1035156e-05
+offset_bottom = 0.07199097
+wrap_mode = 1
+
+[node name="Apply" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscription" unique_id=558005994]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.88000005
+anchor_top = 0.067
+anchor_right = 0.9760001
+anchor_bottom = 0.24400002
+offset_top = -0.06000042
+offset_right = 0.00024414063
+offset_bottom = 2.3520927
+text = "修改"
+
+[node name="BehaveButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=2047362013]
+visible = false
+layout_mode = 2
+text = "角色动作（制造中）"
+
+[node name="Behave" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1016188267]
+visible = false
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+script = ExtResource("35_4pcu1")
+
+[node name="Title" type="Label" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Behave" unique_id=1935705237]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.026
+anchor_right = 0.127
+anchor_bottom = 0.18100001
+offset_left = 0.059203625
+offset_top = 0.07206392
+offset_right = 0.059200287
+offset_bottom = 0.072063446
+text = "角色动作："
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Behave" unique_id=675930537]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.367
+anchor_top = 0.066
+anchor_right = 0.9760001
+anchor_bottom = 0.94600004
+offset_left = 0.0592041
+offset_top = 0.0720644
+offset_right = -3.0517578e-05
+offset_bottom = 0.072052
+expand_mode = 2
+
+[node name="Apply" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Behave" unique_id=132376775]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.74600005
+anchor_right = 0.11100001
+anchor_bottom = 0.94600004
+offset_left = 0.059203625
+offset_top = 0.072052
+offset_right = 0.059200287
+offset_bottom = 0.072052
+text = "修改"
+
+[node name="Button2" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Behave" unique_id=1737084281]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.015000001
+anchor_top = 0.46600002
+anchor_right = 0.11100001
+anchor_bottom = 0.666
+offset_left = 0.059203625
+offset_top = 0.07205963
+offset_right = 0.059200287
+offset_bottom = 0.07206726
+text = "上传"
+
+[node name="BackgroundMusicButton" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=501658343]
+visible = false
+layout_mode = 2
+text = "背景音乐（制作中）"
+
+[node name="BackgroundMusic" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1138283984]
+visible = false
+layout_mode = 2
+script = ExtResource("36_7eg6f")
+
+[node name="Config" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑" unique_id=820231067]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.91600007
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.44519
+offset_top = 27.756714
+offset_right = -10.5251465
+offset_bottom = 27.726074
+grow_horizontal = 0
+grow_vertical = 0
+theme = SubResource("Theme_028el")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config" unique_id=980055189]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.155
+anchor_right = 0.95800006
+anchor_bottom = 0.78800005
+offset_left = 0.14506531
+offset_top = -0.016498566
+offset_right = 0.10180664
+offset_bottom = 2.0286102
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_jofbb")
+alignment = 1
+
+[node name="Refresh" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer" unique_id=658249071]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+text = "刷新"
+
+[node name="Save" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer" unique_id=1528229040]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+text = "保存"
+
+[node name="StartMenu" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer" unique_id=1633677]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+text = "主菜单"
+
+[node name="Quit" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer" unique_id=867439049]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+text = "退出"
+
+[node name="设定" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer" unique_id=2099260470]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="Panel" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/设定" unique_id=1684866099]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/EditorPanel/TabContainer/设定/Panel" unique_id=845379862]
+layout_mode = 0
+offset_left = 218.496
+offset_top = 62.215996
+offset_right = 1594.496
+offset_bottom = 750.216
+texture = ExtResource("23_n53tw")
+expand_mode = 2
+script = ExtResource("35_vqjab")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/EditorPanel/TabContainer/设定/Panel" unique_id=1809207436]
+layout_mode = 0
+offset_left = 786.496
+offset_top = 798.216
+offset_right = 826.496
+offset_bottom = 838.216
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/EditorPanel/TabContainer/设定/Panel/Panel" unique_id=1317719835]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 168.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_h3axc")
+
+[node name="Button" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/设定/Panel/Panel/HBoxContainer" unique_id=283396851]
+layout_mode = 2
+theme = SubResource("Theme_ue0mw")
+text = "上传背景图"
+
+[node name="Button2" type="Button" parent="CanvasLayer/EditorPanel/TabContainer/设定/Panel/Panel/HBoxContainer" unique_id=714128353]
+layout_mode = 2
+theme = SubResource("Theme_vqjab")
+text = "返回"
+
+[node name="Path" type="Panel" parent="CanvasLayer/EditorPanel" unique_id=93016690]
+layout_mode = 0
+offset_right = 712.0
+offset_bottom = 32.0
+
+[node name="Label" type="Label" parent="CanvasLayer/EditorPanel/Path" unique_id=1676353218]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Menu" type="Control" parent="CanvasLayer" unique_id=1548678722]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="Panel" parent="CanvasLayer/Menu" unique_id=1623872310]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Menu/Background" unique_id=1158906947]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Setting" type="Panel" parent="CanvasLayer/Menu" unique_id=135803690]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.042000003
+anchor_top = 0.062000003
+anchor_right = 0.96500003
+anchor_bottom = 0.92600006
+offset_left = -0.3840027
+offset_top = -0.1760025
+offset_right = 0.3199463
+offset_bottom = -0.048034668
+
+[node name="Config" type="Panel" parent="CanvasLayer/Menu/Setting" unique_id=552588555]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.39800003
+anchor_top = 0.88600004
+anchor_right = 0.97
+anchor_bottom = 0.98600006
+offset_left = 0.5279541
+offset_top = -0.16003418
+offset_right = -0.080078125
+offset_bottom = -0.16003418
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Menu/Setting/Config" unique_id=57005195]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.017
+anchor_top = 0.143
+anchor_right = 0.98300004
+anchor_bottom = 0.85700005
+offset_left = -0.1600008
+offset_top = -0.008000374
+offset_right = 0.15997314
+offset_bottom = 0.0079956055
+theme = SubResource("Theme_67ri8")
+alignment = 1
+
+[node name="Save" type="Button" parent="CanvasLayer/Menu/Setting/Config/HBoxContainer" unique_id=2008953949]
+layout_mode = 2
+text = "保存"
+icon = SubResource("AtlasTexture_grrlh")
+
+[node name="Load" type="Button" parent="CanvasLayer/Menu/Setting/Config/HBoxContainer" unique_id=1621585630]
+layout_mode = 2
+text = "读取"
+icon = SubResource("AtlasTexture_0i4oc")
+
+[node name="StartMenu" type="Button" parent="CanvasLayer/Menu/Setting/Config/HBoxContainer" unique_id=899652075]
+layout_mode = 2
+text = "主菜单"
+icon = SubResource("AtlasTexture_vapsy")
+
+[node name="Return" type="Button" parent="CanvasLayer/Menu/Setting/Config/HBoxContainer" unique_id=150700402]
+layout_mode = 2
+text = "返回"
+icon = SubResource("AtlasTexture_bsumw")
+
+[node name="Quit" type="Button" parent="CanvasLayer/Menu/Setting/Config/HBoxContainer" unique_id=123275689]
+layout_mode = 2
+text = "退出"
+icon = SubResource("AtlasTexture_fwcvl")
+
+[node name="MainMenu" type="TabContainer" parent="CanvasLayer/Menu/Setting" unique_id=2085123064]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.030000001
+anchor_top = 0.057000004
+anchor_right = 0.97
+anchor_bottom = 0.85700005
+offset_left = 0.07999802
+offset_top = 0.07999802
+offset_right = -0.080078125
+offset_bottom = 0.079956055
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 0
+script = ExtResource("16_q0sk7")
+slot_panel = ExtResource("4_4hmqs")
+button_group = ExtResource("21_vapsy")
+
+[node name="存档" type="Panel" parent="CanvasLayer/Menu/Setting/MainMenu" unique_id=882562504]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/Menu/Setting/MainMenu/存档" unique_id=2037452150]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Menu/Setting/MainMenu/存档/ScrollContainer" unique_id=178160107]
+layout_mode = 2
+
+[node name="DirDialog" type="FileDialog" parent="CanvasLayer" unique_id=1838832633]
+oversampling_override = 1.0
+title = "Open a Directory"
+file_mode = 2
+access = 2
+use_native_dialog = true
+
+[node name="BackgroundDialog" type="FileDialog" parent="CanvasLayer" unique_id=1619532496]
+oversampling_override = 1.0
+title = "Open a File"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.png ; PNG Images", "*.jpg ; JPG Images")
+use_native_dialog = true
+
+[node name="CharacterDialog" type="FileDialog" parent="CanvasLayer" unique_id=1840924717]
+oversampling_override = 1.0
+title = "Open a File"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.png ; PNG Images", "*.jpg ; JPG Images")
+use_native_dialog = true
+
+[node name="StoryOverrideCheck" type="Popup" parent="CanvasLayer" unique_id=1982804366]
+oversampling_override = 1.0
+size = Vector2i(500, 200)
+
+[node name="Panel" type="Panel" parent="CanvasLayer/StoryOverrideCheck" unique_id=464504685]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/StoryOverrideCheck/Panel" unique_id=569021692]
+layout_mode = 1
+offset_left = 72.0
+offset_top = 56.0
+offset_right = 282.0
+offset_bottom = 98.0
+text = "是否覆盖故事："
+label_settings = SubResource("LabelSettings_cgvj2")
+
+[node name="Label2" type="Label" parent="CanvasLayer/StoryOverrideCheck/Panel" unique_id=1271245370]
+layout_mode = 1
+offset_left = 280.0
+offset_top = 56.0
+offset_right = 432.0
+offset_bottom = 98.0
+text = "故事1"
+label_settings = SubResource("LabelSettings_cgvj2")
+horizontal_alignment = 1
+
+[node name="Yes" type="Button" parent="CanvasLayer/StoryOverrideCheck/Panel" unique_id=1139785366]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 144.0
+offset_right = 200.0
+offset_bottom = 175.0
+text = "是"
+
+[node name="No" type="Button" parent="CanvasLayer/StoryOverrideCheck/Panel" unique_id=906655957]
+layout_mode = 0
+offset_left = 312.0
+offset_top = 144.0
+offset_right = 384.0
+offset_bottom = 175.0
+text = "否"
+
+[node name="StartBackground" type="FileDialog" parent="CanvasLayer" unique_id=1261599168]
+title = "Open a File"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.png ; PNG Images", "*.jpg ; JPG Images")
+use_native_dialog = true
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1648492888]
+size = Vector2i(1920, 1080)
+
+[node name="StoryBoard" parent="SubViewport" unique_id=640311486 instance=ExtResource("23_d00gp")]
+is_preview = true
+
+[connection signal="game_loading" from="." to="Data" method="load_game"]
+[connection signal="game_started" from="." to="Data" method="game_start"]
+[connection signal="next_story" from="." to="Data" method="get_next_story"]
+[connection signal="game_end" from="Data" to="CanvasLayer/StoryBoard/GameEnd" method="_on_data_game_end"]
+[connection signal="game_loaded" from="Data" to="CanvasLayer" method="_on_load_data_select_game_continued"]
+[connection signal="send_choice" from="Data" to="CanvasLayer/StoryBoard/Choices" method="_on_data_send_choice"]
+[connection signal="send_story" from="Data" to="CanvasLayer/StoryBoard" method="_on_data_send_story"]
+[connection signal="in_editor" from="CanvasLayer" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" method="_on_canvas_layer_in_editor"]
+[connection signal="in_game" from="CanvasLayer" to="CanvasLayer/Menu/Setting/MainMenu" method="_on_canvas_layer_in_game"]
+[connection signal="load_data" from="CanvasLayer" to="CanvasLayer/Menu/Setting/MainMenu" method="get_data"]
+[connection signal="pressed" from="CanvasLayer/Start/Config/HBoxContainer/GameStart" to="." method="game_start"]
+[connection signal="pressed" from="CanvasLayer/Start/Config/HBoxContainer/GameStart" to="CanvasLayer" method="_on_game_start_pressed"]
+[connection signal="pressed" from="CanvasLayer/Start/Config/HBoxContainer/GameContinue" to="CanvasLayer/Start/LoadDataSelect" method="_on_game_continue_pressed"]
+[connection signal="pressed" from="CanvasLayer/Start/Config/HBoxContainer/EditorPanel" to="CanvasLayer" method="_on_editor_panel_pressed"]
+[connection signal="pressed" from="CanvasLayer/Start/Config/HBoxContainer/Folder" to="CanvasLayer" method="_on_folder_pressed"]
+[connection signal="pressed" from="CanvasLayer/Start/Config/HBoxContainer/Menu" to="CanvasLayer" method="_on_menu_pressed"]
+[connection signal="pressed" from="CanvasLayer/Start/Config/HBoxContainer/Quit" to="." method="game_quit"]
+[connection signal="game_continued" from="CanvasLayer/Start/LoadDataSelect" to="Data" method="load_game"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/Board/Config/GridContainer/Save" to="Data" method="quick_save"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/Board/Config/GridContainer/Load" to="Data" method="quick_load"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/Board/Config/GridContainer/Next" to="CanvasLayer/StoryBoard" method="_on_next_pressed"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/Board/Config/GridContainer/Auto" to="CanvasLayer/StoryBoard" method="_on_auto_pressed"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/Board/Config/GridContainer/Menu" to="CanvasLayer" method="_on_menu_pressed"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/Board/Config/GridContainer/StartMenu" to="CanvasLayer" method="_on_start_menu_pressed"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/Board/Config/GridContainer/Quit" to="." method="game_quit"]
+[connection signal="choiced" from="CanvasLayer/StoryBoard/Choices" to="Data" method="_on_choices_choiced"]
+[connection signal="pressed" from="CanvasLayer/StoryBoard/GameEnd/Button" to="CanvasLayer" method="_on_start_menu_pressed"]
+[connection signal="timeout" from="CanvasLayer/StoryBoard/StoryTimer" to="CanvasLayer/StoryBoard" method="_on_story_timer_timeout"]
+[connection signal="connection_request" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" method="_on_connection_request"]
+[connection signal="disconnection_request" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" method="_on_disconnection_request"]
+[connection signal="story_found" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_graph_edit_story_found"]
+[connection signal="story_found" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" to="SubViewport/StoryBoard" method="_on_graph_edit_story_found"]
+[connection signal="finding_story" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" method="_on_review_finding_story"]
+[connection signal="button_down" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_last_button_down"]
+[connection signal="button_down" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" method="_on_button_down"]
+[connection signal="button_up" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" method="_on_button_up"]
+[connection signal="mouse_entered" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Last" method="_on_mouse_exited"]
+[connection signal="button_down" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_next_button_down"]
+[connection signal="button_down" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" method="_on_button_down"]
+[connection signal="button_up" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" method="_on_button_up"]
+[connection signal="mouse_entered" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Next" method="_on_mouse_exited"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Button" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_search_id_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Create" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_create_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ID/HBoxContainer/Delete" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_delete_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/PreviewButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/PreviewWindow" method="_on_preview_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/ChoicesButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices" method="_on_choices_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices/ChoiceAddPanel/Add" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Choices" method="_on_add_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/SpeakerButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Speaker" method="_on_speaker_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Speaker/Apply" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Speaker" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Story" method="_on_story_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Story/Apply" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Story" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/BackgroundButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" method="_on_background_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background/Apply" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background/Update" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" method="_on_update_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background/Delete" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" method="_on_delete_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/CharacterButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" method="_on_character_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character/Apply" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character/Update" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" method="_on_update_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character/Delete" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" method="_on_delete_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryNameButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryName" method="_on_story_name_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryName/Apply" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryName" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscriptionButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscription" method="_on_story_discription_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscription/Apply" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/StoryDiscription" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/BehaveButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Behave" method="_on_behave_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/BackgroundMusicButton" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/BackgroundMusic" method="_on_background_music_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer/Refresh" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/GraphEdit" method="_on_refresh_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer/Save" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_save_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer/StartMenu" to="CanvasLayer" method="_on_start_menu_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/故事编辑/Config/HBoxContainer/Quit" to="." method="game_quit"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/设定/Panel/Panel/HBoxContainer/Button" to="CanvasLayer/EditorPanel/TabContainer/设定/Panel/TextureRect" method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/EditorPanel/TabContainer/设定/Panel/Panel/HBoxContainer/Button2" to="CanvasLayer" method="_on_start_menu_pressed"]
+[connection signal="pressed" from="CanvasLayer/Menu/Setting/Config/HBoxContainer/Save" to="CanvasLayer/Menu/Setting/MainMenu" method="_on_save_pressed"]
+[connection signal="pressed" from="CanvasLayer/Menu/Setting/Config/HBoxContainer/Load" to="CanvasLayer/Menu/Setting/MainMenu" method="_on_load_pressed"]
+[connection signal="pressed" from="CanvasLayer/Menu/Setting/Config/HBoxContainer/StartMenu" to="CanvasLayer" method="_on_start_menu_pressed"]
+[connection signal="pressed" from="CanvasLayer/Menu/Setting/Config/HBoxContainer/Return" to="CanvasLayer" method="_on_return_pressed"]
+[connection signal="pressed" from="CanvasLayer/Menu/Setting/Config/HBoxContainer/Quit" to="." method="game_quit"]
+[connection signal="canceled" from="CanvasLayer/DirDialog" to="CanvasLayer" method="_on_file_dialog_canceled"]
+[connection signal="confirmed" from="CanvasLayer/DirDialog" to="CanvasLayer" method="_on_file_dialog_confirmed"]
+[connection signal="dir_selected" from="CanvasLayer/DirDialog" to="Data" method="_on_file_dialog_dir_selected"]
+[connection signal="dir_selected" from="CanvasLayer/DirDialog" to="CanvasLayer" method="_on_file_dialog_dir_selected"]
+[connection signal="file_selected" from="CanvasLayer/BackgroundDialog" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Background" method="_on_background_dialog_file_selected"]
+[connection signal="file_selected" from="CanvasLayer/CharacterDialog" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review/VBoxContainer/ScrollContainer/VBoxContainer/Character" method="_on_character_dialog_file_selected"]
+[connection signal="pressed" from="CanvasLayer/StoryOverrideCheck/Panel/Yes" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_yes_pressed"]
+[connection signal="pressed" from="CanvasLayer/StoryOverrideCheck/Panel/No" to="CanvasLayer/EditorPanel/TabContainer/故事编辑/Review" method="_on_no_pressed"]
+[connection signal="file_selected" from="CanvasLayer/StartBackground" to="CanvasLayer/EditorPanel/TabContainer/设定/Panel/TextureRect" method="_on_start_background_file_selected"]
